@@ -89,8 +89,6 @@ void MoveOrbitals(entt::registry &registry)
     {
         orb.Angle += orb.AngularSpeed;
         orb.orbitAngle += orb.orbitAngularSpeed;
-        raylib::Vector3 u{1.f, 0.f, 0.f};
-        raylib::Vector3 v{0, cos(orb.orbitAngle), sin(orb.orbitAngle)};
         pos.position =
             raylib::Vector3{
                 orb.targetPosition.x + cos(orb.Angle),
